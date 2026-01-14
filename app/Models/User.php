@@ -17,8 +17,16 @@ class User extends Authenticatable
      *
      * @var array<int, string>
      */
+<<<<<<< HEAD
     protected $table = 'user';
     protected $guarded = ['id'];
+=======
+    protected $fillable = [
+        'name',
+        'email',
+        'password',
+    ];
+>>>>>>> 2db182096f6ebf249b856a732d346e25bcf18866
 
     /**
      * The attributes that should be hidden for serialization.
@@ -37,6 +45,11 @@ class User extends Authenticatable
      */
     protected $casts = [
         'email_verified_at' => 'datetime',
+<<<<<<< HEAD
         'password' => 'hashed',
     ];
 }
+=======
+    ];
+}
+>>>>>>> 2db182096f6ebf249b856a732d346e25bcf18866

@@ -1,5 +1,6 @@
 <?php
 
+<<<<<<< HEAD
 use App\Http\Controllers\AdminController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\LoginController;
@@ -36,3 +37,21 @@ Route::post('/admin/barang-keluar/simpan', [BarangKeluarController::class, 'simp
 Route::get('/admin/barang-masuk', [BarangMasukController::class, 'index']);
 Route::get('/admin/barang-masuk/tambah', [BarangMasukController::class, 'tambah']);
 Route::post('/admin/barang-masuk/simpan', [BarangMasukController::class, 'simpan']);
+=======
+use Illuminate\Support\Facades\Route;
+
+/*
+|--------------------------------------------------------------------------
+| Web Routes
+|--------------------------------------------------------------------------
+|
+| Here is where you can register web routes for your application. These
+| routes are loaded by the RouteServiceProvider and all of them will
+| be assigned to the "web" middleware group. Make something great!
+|
+*/
+
+Route::get('/', function () {
+    return view('welcome');
+});
+>>>>>>> 2db182096f6ebf249b856a732d346e25bcf18866
